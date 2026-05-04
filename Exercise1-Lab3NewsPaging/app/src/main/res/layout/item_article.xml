@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/articleRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_marginBottom="10dp"
+    android:background="#FFFFFF">
+
+    <ImageView
+        android:id="@+id/imgArticle"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:scaleType="centerCrop"
+        android:background="#DDDDDD" />
+
+    <TextView
+        android:id="@+id/tvArticleTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Article title"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="#111111"
+        android:paddingTop="8dp" />
+
+    <TextView
+        android:id="@+id/tvArticleDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Article description"
+        android:textSize="14sp"
+        android:textColor="#555555"
+        android:paddingTop="4dp" />
+
+    <TextView
+        android:id="@+id/tvArticleSource"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Source"
+        android:textSize="12sp"
+        android:textColor="#777777"
+        android:paddingTop="6dp" />
+
+    <TextView
+        android:id="@+id/tvSentiment"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Neutral"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp"
+        android:layout_marginTop="8dp"
+        android:background="#777777" />
+
+</LinearLayout>
